@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Abisam's Clothing — custom fashion design and tailoring for men and women.">
+<title>Abisam's Clothing | Custom Fashion</title>
+<style>
+:root{--ink:#171513;--cream:#f7f1e8;--gold:#b58b52;--muted:#766f66;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+header{background:#171513;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-family:Georgia,serif;font-size:1.35rem;letter-spacing:.04em}.brand span{color:#d8b77e}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:.9rem}
+.hero{padding:70px 7%;background:linear-gradient(115deg,#2b2520,#67513c);color:white}
+.hero small{color:#e3c99f;text-transform:uppercase;letter-spacing:.18em}.hero h1{font:clamp(2.4rem,7vw,5rem)/1.05 Georgia,serif;max-width:760px;margin:15px 0}.hero p{max-width:570px;color:#eee2d3}
+.btn{display:inline-block;background:var(--gold);color:#171513;text-decoration:none;padding:13px 20px;border:0;border-radius:3px;font-weight:bold;cursor:pointer}
+section{padding:54px 6%}.section-head{text-align:center;max-width:680px;margin:0 auto 30px}.section-head h2{font:2.2rem Georgia,serif;margin:0 0 8px}.section-head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1100px;margin:auto}
+.product{background:white;border:1px solid #e9dfd2;padding:14px;border-radius:5px}
+.preview{height:190px;border-radius:4px;background:linear-gradient(145deg,#d9c5aa,#8e6d4d);display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;font:1.15rem Georgia,serif;padding:20px}
+.product:nth-child(2n) .preview{background:linear-gradient(145deg,#b9a28c,#51433a)}
+.product:nth-child(3n) .preview{background:linear-gradient(145deg,#d4c6b4,#8a7770)}
+.product h3{margin:13px 0 4px;font:1.2rem Georgia,serif}.product p{color:var(--muted);font-size:.9rem;margin:0 0 10px}
+.price{font-weight:bold;color:#8a6536}.product button{margin-top:12px;width:100%;padding:11px;background:#171513;color:white;border:0;border-radius:3px;cursor:pointer}
+.info{background:#fff}.pricecards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;max-width:800px;margin:auto}
+.pricecard{padding:25px;background:var(--cream);border:1px solid #e6d9c8;border-radius:5px}.pricecard h3{font:1.35rem Georgia,serif}.amount{font-size:1.8rem;font-weight:bold;color:#8a6536}
+.order{max-width:760px;margin:auto;background:white;padding:24px;border-radius:5px}
+label{display:block;font-weight:bold;margin:14px 0 6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d8cbbb;border-radius:3px;font:inherit;background:white}
+.cart{background:#f7f1e8;padding:15px;margin:12px 0;border-radius:4px}.cart-row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid #e4d9cb}
+.remove{background:none;border:0;color:#8b3c30;text-decoration:underline;cursor:pointer}
+.note{font-size:.9rem;color:var(--muted)}footer{text-align:center;background:#171513;color:#eee;padding:28px 15px}
+@media(max-width:600px){header{padding:15px 5%}nav{gap:12px}.hero{padding:55px 6%}section{padding:42px 5%}.order{padding:17px}}
+</style>
+</head>
+<body>
+<header><div class="brand">ABISAM'S <span>CLOTHING</span></div><nav><a href="#designs">Designs</a><a href="#prices">Pricing</a><a href="#order">Order</a></nav></header>
+<main>
+<div class="hero"><small>Made with style • Made for you</small><h1>Wear your confidence.</h1><p>Custom fashion design and tailoring for women and men. Explore styles, choose your favourites and send your order details directly to us on WhatsApp.</p><a class="btn" href="#designs">Explore designs</a></div>
+<section id="designs"><div class="section-head"><h2>Explore our styles</h2><p>Choose a style to add it to your selection. These are sample design placeholders; replace them with Abisam's actual fashion photographs before promoting the site.</p></div>
+<div class="grid" id="products">
+<article class="product"><div class="preview">Ladies' Slit & Kaba</div><h3>Ladies' Slit & Kaba</h3><p>Traditional elegance with a modern finish.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Ladies’ Slit & Kaba')">Add to selection</button></article>
+<article class="product"><div class="preview">Modern Two-Piece</div><h3>Modern Ladies' Two-Piece</h3><p>A coordinated look for your occasion.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Modern Ladies’ Two-Piece')">Add to selection</button></article>
+<article class="product"><div class="preview">Modern Dress</div><h3>Modern Ladies' Dress</h3><p>Custom-made dresses in your preferred style.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Modern Ladies’ Dress')">Add to selection</button></article>
+<article class="product"><div class="preview">Men's Two-Piece</div><h3>Men's Two-Piece</h3><p>Smart custom outfits for different occasions.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Men’s Two-Piece')">Add to selection</button></article>
+<article class="product"><div class="preview">Men's Kaftan</div><h3>Men's Kaftan</h3><p>Comfortable, tailored and refined.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Men’s Kaftan')">Add to selection</button></article>
+<article class="product"><div class="preview">Custom Outfit</div><h3>Custom Outfit</h3><p>Share your inspiration and let us discuss your design.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Custom Outfit')">Add to selection</button></article>
+</div></section>
+<section class="info" id="prices"><div class="section-head"><h2>Simple starting prices</h2><p>Your final price depends on the style, fabric and details. We will confirm everything with you on WhatsApp before you make payment.</p></div>
+<div class="pricecards"><div class="pricecard"><h3>You bring your materials</h3><div class="amount">GH₵150</div><p>Starting sewing/design price when you provide your own fabric and materials.</p></div><div class="pricecard"><h3>We provide everything</h3><div class="amount">GH₵300–350</div><p>Estimated price when Abisam's Clothing supplies the fabric and materials. Depends on the design.</p></div></div></section>
+<section id="order"><div class="section-head"><h2>Make an order enquiry</h2><p>Add your selected styles and send your details to us on WhatsApp.</p></div>
+<div class="order"><h3>Your selection</h3><div class="cart" id="cart">No styles selected yet.</div>
+<label for="name">Your name</label><input id="name" placeholder="Enter your name">
+<label for="phone">Your contact number</label><input id="phone" placeholder="Enter your phone number">
+<label for="materials">Materials</label><select id="materials"><option value="I will bring my own materials — starting at GH₵150">I will bring my own materials — starting at GH₵150</option><option value="Please provide fabric and materials — estimated GH₵300–350">Please provide fabric and materials — estimated GH₵300–350</option><option value="I would like advice about materials and pricing">I would like advice about materials and pricing</option></select>
+<label for="notes">Design, colour, measurements or other notes</label><textarea id="notes" rows="4" placeholder="Tell us about the style you want..."></textarea>
+<p class="note">Final price, fabric choice, measurements, delivery and payment will be discussed and confirmed on WhatsApp. This website does not take online payments.</p>
+<button class="btn" style="width:100%" onclick="sendOrder()">Send order enquiry on WhatsApp</button>
+</div></section>
+</main><footer><strong>ABISAM'S CLOTHING</strong><p>Custom fashion design for men and women.</p><p>WhatsApp: +233 55 876 9050</p></footer>
+<script>
+const selected=[];
+function add(item){selected.push(item);renderCart();document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+function removeItem(i){selected.splice(i,1);renderCart();}
+function renderCart(){const c=document.getElementById('cart');if(!selected.length){c.textContent='No styles selected yet.';return;}c.innerHTML=selected.map((x,i)=>`<div class="cart-row"><span>${x}</span><button class="remove" onclick="removeItem(${i})">Remove</button></div>`).join('');}
+function sendOrder(){const name=document.getElementById('name').value.trim();const phone=document.getElementById('phone').value.trim();const materials=document.getElementById('materials').value;const notes=document.getElementById('notes').value.trim();if(!name||!phone){alert('Please enter your name and contact number.');return;}if(!selected.length){alert('Please add at least one style to your selection.');return;}const msg=`Hello Abisam's Clothing. I would like to make an order enquiry.%0AName: ${encodeURIComponent(name)}%0AContact: ${encodeURIComponent(phone)}%0ASelected styles: ${encodeURIComponent(selected.join(', '))}%0AMaterials: ${encodeURIComponent(materials)}%0ANotes: ${encodeURIComponent(notes||'None')}`;window.open('https://wa.me/233558769050?text='+msg,'_blank');}
+</script>
+</body></html>
