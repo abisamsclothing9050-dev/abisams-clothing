@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Abisam's Clothing — custom fashion design and tailoring for men and women.">
+<title>Abisam's Clothing | Custom Fashion</title>
+<style>
+:root{--ink:#171513;--cream:#f7f1e8;--gold:#b58b52;--muted:#766f66;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+header{background:#171513;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-family:Georgia,serif;font-size:1.35rem;letter-spacing:.04em}.brand span{color:#d8b77e}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:.9rem}
+.hero{padding:70px 7%;background:linear-gradient(115deg,#2b2520,#67513c);color:white}
+.hero small{color:#e3c99f;text-transform:uppercase;letter-spacing:.18em}.hero h1{font:clamp(2.4rem,7vw,5rem)/1.05 Georgia,serif;max-width:760px;margin:15px 0}.hero p{max-width:570px;color:#eee2d3}
+.btn{display:inline-block;background:var(--gold);color:#171513;text-decoration:none;padding:13px 20px;border:0;border-radius:3px;font-weight:bold;cursor:pointer}
+section{padding:54px 6%}.section-head{text-align:center;max-width:680px;margin:0 auto 30px}.section-head h2{font:2.2rem Georgia,serif;margin:0 0 8px}.section-head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1100px;margin:auto}
+.product{background:white;border:1px solid #e9dfd2;padding:14px;border-radius:5px}
+.preview{height:290px;border-radius:4px;overflow:hidden;background:#e9dfd2;display:block;padding:0}.preview img{width:100%;height:100%;object-fit:cover;display:block}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;max-width:1100px;margin:28px auto 0}.gallery figure{margin:0;background:#fff;padding:8px;border:1px solid #e9dfd2;border-radius:4px}.gallery img{width:100%;height:250px;object-fit:cover;display:block;border-radius:3px}.gallery figcaption{font-size:.82rem;color:var(--muted);padding:7px 2px 2px}
+.product h3{margin:13px 0 4px;font:1.2rem Georgia,serif}.product p{color:var(--muted);font-size:.9rem;margin:0 0 10px}
+.price{font-weight:bold;color:#8a6536}.product button{margin-top:12px;width:100%;padding:11px;background:#171513;color:white;border:0;border-radius:3px;cursor:pointer}
+.info{background:#fff}.pricecards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;max-width:800px;margin:auto}
+.pricecard{padding:25px;background:var(--cream);border:1px solid #e6d9c8;border-radius:5px}.pricecard h3{font:1.35rem Georgia,serif}.amount{font-size:1.8rem;font-weight:bold;color:#8a6536}
+.order{max-width:760px;margin:auto;background:white;padding:24px;border-radius:5px}
+label{display:block;font-weight:bold;margin:14px 0 6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d8cbbb;border-radius:3px;font:inherit;background:white}
+.cart{background:#f7f1e8;padding:15px;margin:12px 0;border-radius:4px}.cart-row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid #e4d9cb}
+.remove{background:none;border:0;color:#8b3c30;text-decoration:underline;cursor:pointer}
+.note{font-size:.9rem;color:var(--muted)}footer{text-align:center;background:#171513;color:#eee;padding:28px 15px}
+@media(max-width:600px){header{padding:15px 5%}nav{gap:12px}.hero{padding:55px 6%}section{padding:42px 5%}.order{padding:17px}}
+</style>
+</head>
+<body>
+<header><div class="brand">ABISAM'S <span>CLOTHING</span></div><nav><a href="#designs">Designs</a><a href="#prices">Pricing</a><a href="#order">Order</a></nav></header>
+<main>
+<div class="hero"><small>Made with style • Made for you</small><h1>Wear your confidence.</h1><p>Custom fashion design and tailoring for women and men. Explore African-inspired looks, choose your favourites and send your order details directly to us on WhatsApp.</p><a class="btn" href="#designs">Explore designs</a></div>
+<section id="designs"><div class="section-head"><h2>Explore our styles</h2><p>Browse African-inspired fashion ideas for women and men. Select a look to discuss a custom version with Abisam's Clothing.</p></div>
+<div class="grid" id="products">
+<article class="product"><div class="preview"><img src="https://images.pexels.com/photos/13998586/pexels-photo-13998586.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Woman in colourful Kente-inspired fitted dress" loading="lazy"></div><h3>Kente-Inspired Dress</h3><p>Colourful statement look for celebrations and special occasions.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Kente-Inspired Dress')">Add to selection</button></article>
+<article class="product"><div class="preview"><img src="https://images.pexels.com/photos/34328277/pexels-photo-34328277.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Woman in green African Ankara dress" loading="lazy"></div><h3>Modern Ankara Dress</h3><p>A bold African-print look with a flowing silhouette.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Modern Ankara Dress')">Add to selection</button></article>
+<article class="product"><div class="preview"><img src="https://images.pexels.com/photos/13286043/pexels-photo-13286043.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Woman wearing green traditional Ghanaian outfit and wrap" loading="lazy"></div><h3>Traditional Occasion Look</h3><p>Elegant traditional styling with coordinated cloth and accessories.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Traditional Occasion Look')">Add to selection</button></article>
+<article class="product"><div class="preview"><img src="https://images.pexels.com/photos/33610328/pexels-photo-33610328.jpeg?auto=compress&cs=tinysrgb&w=900" alt="African-inspired patterned two-piece outfit" loading="lazy"></div><h3>African-Print Two-Piece</h3><p>Matching top and skirt inspiration in vibrant patterned fabric.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('African-Print Two-Piece')">Add to selection</button></article>
+<article class="product"><div class="preview"><img src="https://images.pexels.com/photos/35512566/pexels-photo-35512566.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Two Ghanaian men wearing modern traditional outfits" loading="lazy"></div><h3>Men's Two-Piece</h3><p>Modern tailored looks with African-print details.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Men’s Two-Piece')">Add to selection</button></article>
+<article class="product"><div class="preview"><img src="https://images.pexels.com/photos/34362606/pexels-photo-34362606.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Man wearing beige traditional African kaftan" loading="lazy"></div><h3>Men's Kaftan</h3><p>Clean, relaxed kaftan styling for smart occasions.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Men’s Kaftan')">Add to selection</button></article>
+<article class="product"><div class="preview"><img src="https://images.pexels.com/photos/14197777/pexels-photo-14197777.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Two men in colourful traditional African attire" loading="lazy"></div><h3>Traditional Men's Wear</h3><p>Heritage-inspired outfits for ceremonies and celebrations.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Traditional Men’s Wear')">Add to selection</button></article>
+<article class="product"><div class="preview"><img src="https://images.pexels.com/photos/12716001/pexels-photo-12716001.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Man wearing colourful Ghanaian Kente cloth" loading="lazy"></div><h3>Kente-Inspired Men's Look</h3><p>Traditional cloth inspiration for a custom occasion outfit.</p><span class="price">Price confirmed on WhatsApp</span><button onclick="add('Kente-Inspired Men’s Look')">Add to selection</button></article>
+</div>
+<div class="section-head" style="margin-top:42px"><h2>More African fashion inspiration</h2><p>These reference photographs help customers choose colours, prints and silhouettes. Final garments are custom-made and may differ from the photos.</p></div>
+<div class="gallery">
+<figure><img src="https://images.pexels.com/photos/36603048/pexels-photo-36603048.jpeg?auto=compress&cs=tinysrgb&w=700" alt="African fashion portrait in Kente" loading="lazy"><figcaption>Kente fashion inspiration</figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/37580473/pexels-photo-37580473.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Man in traditional African attire" loading="lazy"><figcaption>Men's traditional style</figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/12716001/pexels-photo-12716001.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Ghanaian man wearing Kente cloth" loading="lazy"><figcaption>Ghanaian Kente inspiration</figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/34328277/pexels-photo-34328277.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Green Ankara dress" loading="lazy"><figcaption>Ankara dress inspiration</figcaption></figure>
+</div></section>
+<section class="info" id="prices"><div class="section-head"><h2>Simple starting prices</h2><p>Your final price depends on the style, fabric and details. We will confirm everything with you on WhatsApp before you make payment.</p></div>
+<div class="pricecards"><div class="pricecard"><h3>You bring your materials</h3><div class="amount">GH₵150</div><p>Starting sewing/design price when you provide your own fabric and materials.</p></div><div class="pricecard"><h3>We provide everything</h3><div class="amount">GH₵300–350</div><p>Estimated price when Abisam's Clothing supplies the fabric and materials. Depends on the design.</p></div></div></section>
+<section id="order"><div class="section-head"><h2>Make an order enquiry</h2><p>Add your selected styles and send your details to us on WhatsApp.</p></div>
+<div class="order"><h3>Your selection</h3><div class="cart" id="cart">No styles selected yet.</div>
+<label for="name">Your name</label><input id="name" placeholder="Enter your name">
+<label for="phone">Your contact number</label><input id="phone" placeholder="Enter your phone number">
+<label for="materials">Materials</label><select id="materials"><option value="I will bring my own materials — starting at GH₵150">I will bring my own materials — starting at GH₵150</option><option value="Please provide fabric and materials — estimated GH₵300–350">Please provide fabric and materials — estimated GH₵300–350</option><option value="I would like advice about materials and pricing">I would like advice about materials and pricing</option></select>
+<label for="notes">Design, colour, measurements or other notes</label><textarea id="notes" rows="4" placeholder="Tell us about the style you want..."></textarea>
+<p class="note">Final price, fabric choice, measurements, delivery and payment will be discussed and confirmed on WhatsApp. This website does not take online payments.</p>
+<button class="btn" style="width:100%" onclick="sendOrder()">Send order enquiry on WhatsApp</button>
+</div></section>
+</main><section style="padding-top:10px;padding-bottom:22px"><p class="note" style="max-width:1000px;margin:auto">Photo credits: reference photographs sourced from Pexels, by Wo Nfoni Media, K Studios, Kenilev Terku, Creative KG, Harry Fynn, Skylight Views, Rhema Xplorer, Asamoah Victor, Solomon Mawuli Boahen and Bobography. Images are inspiration only and do not represent completed work by Abisam's Clothing. <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels license</a>.</p></section><footer><strong>ABISAM'S CLOTHING</strong><p>Custom fashion design for men and women.</p><p>WhatsApp: +233 55 876 9050</p></footer>
+<script>
+const selected=[];
+function add(item){selected.push(item);renderCart();document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+function removeItem(i){selected.splice(i,1);renderCart();}
+function renderCart(){const c=document.getElementById('cart');if(!selected.length){c.textContent='No styles selected yet.';return;}c.innerHTML=selected.map((x,i)=>`<div class="cart-row"><span>${x}</span><button class="remove" onclick="removeItem(${i})">Remove</button></div>`).join('');}
+function sendOrder(){const name=document.getElementById('name').value.trim();const phone=document.getElementById('phone').value.trim();const materials=document.getElementById('materials').value;const notes=document.getElementById('notes').value.trim();if(!name||!phone){alert('Please enter your name and contact number.');return;}if(!selected.length){alert('Please add at least one style to your selection.');return;}const msg=`Hello Abisam's Clothing. I would like to make an order enquiry.%0AName: ${encodeURIComponent(name)}%0AContact: ${encodeURIComponent(phone)}%0ASelected styles: ${encodeURIComponent(selected.join(', '))}%0AMaterials: ${encodeURIComponent(materials)}%0ANotes: ${encodeURIComponent(notes||'None')}`;window.open('https://wa.me/233558769050?text='+msg,'_blank');}
+</script>
+</body></html>
