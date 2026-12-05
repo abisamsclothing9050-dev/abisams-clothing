@@ -26,16 +26,17 @@
 
 <section class="occasion-section" id="browseOccasions">
   <h2 class="section">Browse by Occasion</h2>
-  <p class="occasion-intro">Choose an occasion first. Open its gallery to explore outfit ideas, then select the look you would like Abisam’s Clothing to make.</p>
+  <p class="occasion-intro">Choose an occasion first. Each collection starts with five separate style inspirations. Select a look to add it to your order request.</p>
+  <p class="occasion-intro"><strong>Note:</strong> These pictures are style references, not exact sewing patterns. Ask us to confirm fabric, measurements, and front/back details before sewing.</p>
   <div class="occasion-category-grid" id="occasionCategories">
-    <article class="occasion-category"><img src="https://i.pinimg.com/originals/3c/08/dc/3c08dccae3bf241a3d2d79c1fb285fb4.jpg" alt="Red and black Ghanaian funeral outfit" loading="lazy" onerror="showImageFallback(this)"><div class="occasion-category-info"><h3>Funeral Outfits</h3><p>Respectful black, red and black-and-white styles. Always follow the family’s announced colours.</p><button type="button" onclick="openOccasion('funeral')">Browse 20 styles</button></div></article>
-    <article class="occasion-category"><img src="https://static.wixstatic.com/media/33a0c8_6521e72d3d9446d9bdf4d1537060eb29~mv2.jpg" alt="Modern African print church dress" loading="lazy" onerror="showImageFallback(this)"><div class="occasion-category-info"><h3>Church Outfits</h3><p>Elegant dresses, kaba and slit, modest two-piece looks and smart traditional wear.</p><button type="button" onclick="openOccasion('church')">Browse 20 styles</button></div></article>
-    <article class="occasion-category"><img src="https://laviye.com/cdn/shop/products/LAV-1511-810_e2bf9159-7863-4641-97c6-de60bb3b40b5.jpg?v=1612535709&width=800" alt="Colourful African print wedding fashion" loading="lazy" onerror="showImageFallback(this)"><div class="occasion-category-info"><h3>Wedding Outfits</h3><p>Modern African print gowns, lace looks, kente details and smart men’s styles.</p><button type="button" onclick="openOccasion('wedding')">Browse 20 styles</button></div></article>
-    <article class="occasion-category"><img src="https://www.myafricanfashions.com/cdn/shop/articles/Mcja42SeYwS.webp?v=1765416030" alt="Colourful modern African casual fashion" loading="lazy" onerror="showImageFallback(this)"><div class="occasion-category-info"><h3>Casual &amp; Everyday</h3><p>Comfortable everyday dresses, shirts, matching sets and relaxed African print looks.</p><button type="button" onclick="openOccasion('casual')">Browse 20 styles</button></div></article>
+    <article class="occasion-category"><img src="https://i.pinimg.com/originals/3c/08/dc/3c08dccae3bf241a3d2d79c1fb285fb4.jpg" alt="Red and black Ghanaian funeral outfit" loading="lazy" onerror="showImageFallback(this)"><div class="occasion-category-info"><h3>Funeral Outfits</h3><p>Respectful black, red and black-and-white styles. Always follow the family’s announced colours.</p><button type="button" onclick="openOccasion('funeral')">Browse 5 styles</button></div></article>
+    <article class="occasion-category"><img src="https://static.wixstatic.com/media/33a0c8_6521e72d3d9446d9bdf4d1537060eb29~mv2.jpg" alt="Modern African print church dress" loading="lazy" onerror="showImageFallback(this)"><div class="occasion-category-info"><h3>Church Outfits</h3><p>Elegant dresses, kaba and slit, modest two-piece looks and smart traditional wear.</p><button type="button" onclick="openOccasion('church')">Browse 5 styles</button></div></article>
+    <article class="occasion-category"><img src="https://laviye.com/cdn/shop/products/LAV-1511-810_e2bf9159-7863-4641-97c6-de60bb3b40b5.jpg?v=1612535709&width=800" alt="Colourful African print wedding fashion" loading="lazy" onerror="showImageFallback(this)"><div class="occasion-category-info"><h3>Wedding Outfits</h3><p>Modern African print gowns, lace looks, kente details and smart men’s styles.</p><button type="button" onclick="openOccasion('wedding')">Browse 5 styles</button></div></article>
+    <article class="occasion-category"><img src="https://www.myafricanfashions.com/cdn/shop/articles/Mcja42SeYwS.webp?v=1765416030" alt="Colourful modern African casual fashion" loading="lazy" onerror="showImageFallback(this)"><div class="occasion-category-info"><h3>Casual &amp; Everyday</h3><p>Comfortable everyday dresses, shirts, matching sets and relaxed African print looks.</p><button type="button" onclick="openOccasion('casual')">Browse 5 styles</button></div></article>
   </div>
   <div class="occasion-gallery-view" id="occasionGalleryView">
     <div class="occasion-gallery-head"><button type="button" onclick="closeOccasion()">← All occasions</button><h2 id="occasionGalleryTitle">Funeral Outfits</h2><span></span></div>
-    <p class="occasion-count" id="occasionCount">20 outfit ideas</p>
+    <p class="occasion-count" id="occasionCount">5 style inspirations</p>
     <div class="occasion-grid" id="occasionGallery" aria-live="polite"></div>
   </div>
 </section>
@@ -63,10 +64,10 @@ const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwd6qCyLfaasA
 
 const occasionPhotos = ["https://static.wixstatic.com/media/33a0c8_a2e8801622bc4328a5d541384507b6c2~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_1208c75070b846359ec275fe7ef09ecd~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_5b6456e5f5b9477b850b1d94b6b024d3~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_ad50a8f4be244dd18e577f34a69131c3~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_1c78fe934bd74c22ab4a352be7fa9036~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_848300a6852a45dfb53ad970782d1e3e~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_96834d17657d431caa86b397b692c858~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_df203f0a78a04b2dbb68af41aa4ceaea~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_58e672f8f21145c0a89273c286e229a9~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_509e1fab7ea6495583f7fcad264818ca~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_43d94e390a184f91a04297ef240520ab~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_1827dd8a926c4aaba2ffa05002766aee~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_9684c38c3d6c494d94adca2a53ee2b04~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_e27b081bb23a41bb822b55bdf91de2c2~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_23fa6e2f7e294aaea1a5d157f81fccc8~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_85144074d7544daba4463bf16c4ec559~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_87e2969b5cae4aa48d591fbfb6884ed8~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_6eb806e7977e41da93655c7874534c3f~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_3d77a2ac3dd9498fb21e3e7aad05f61b~mv2.jpg", "https://static.wixstatic.com/media/33a0c8_68004f44d07f42158f7eedb7d799c2fd~mv2.jpg"];
 const occasionOutfits = {
-  funeral: {label:'Funeral Outfits', names:['Black and Red Kaba & Slit','Classic Black Kaba','Red and Black Ankara Dress','Black Lace Mourning Dress','Black Two-Piece Set','Red Funeral Cloth Style','Black Peplum Dress','Black and White Formal Look','Traditional Wrapper and Blouse','Black Kaftan for Men','Dark Senator Set','Black Tailored Suit','Red and Black Matching Set','Simple Long-Sleeve Dress','Black Adinkra-Inspired Look','Modest Funeral Gown','Classic Black Skirt Set','Red Kaba with Matching Slit','Black Formal Kaftan','Custom Funeral Design']},
-  church: {label:'Church Outfits', names:['Elegant Sunday Dress','Modern Kaba & Slit','Ankara Midi Dress','Modest Peplum Two-Piece','Lace Sunday Gown','Classic Church Kaftan','Flared Sleeve Dress','African Print Maxi Dress','Smart Ladies Two-Piece','Pleated Sunday Dress','Elegant Long-Sleeve Dress','Men’s Traditional Kaftan','Men’s Smart Two-Piece','Ankara Blouse and Skirt','Modest A-Line Dress','Church Suit Style','Classic Wrap Dress','Embroidered Kaftan','Sunday Best Matching Set','Custom Church Design']},
-  wedding: {label:'Wedding Outfits', names:['Kente-Inspired Occasion Gown','Lace Kaba & Slit','Modern Asoebi Dress','Ankara Mermaid Gown','Elegant Wedding Guest Kaftan','African Print Two-Piece','Embellished Maxi Dress','Off-Shoulder Occasion Gown','Classic Lace Dress','Kente Detail Dress','Men’s Wedding Kaftan','Tailored Senator Set','African Print Suit','Matching Couple Outfits','Peplum Wedding Set','Flowing Reception Gown','Modern Asoebi Two-Piece','Formal Embroidered Kaftan','Elegant Wedding Guest Dress','Custom Wedding Design']},
-  casual: {label:'Casual & Everyday Outfits', names:['Everyday Ankara Shirt Dress','Relaxed Two-Piece Set','Casual Midi Dress','African Print Top and Jeans','Comfortable Kaftan','Simple Day Dress','Ankara Shirt and Trousers','Weekend Matching Set','Easy Wrap Dress','Casual Peplum Top','Men’s Print Shirt','Relaxed Senator Set','Everyday Maxi Dress','Smart Casual Co-Ord','Printed Blouse and Skirt','Casual Jumpsuit','Lightweight Day Kaftan','Modern Shirt Dress','Easy Weekend Outfit','Custom Everyday Design']}
+  funeral: {label:'Funeral Outfits', names:['Funeral Style 1','Funeral Style 2','Funeral Style 3','Funeral Style 4','Funeral Style 5'], start:0},
+  church: {label:'Church Outfits', names:['Church Style 1','Church Style 2','Church Style 3','Church Style 4','Church Style 5'], start:5},
+  wedding: {label:'Wedding Outfits', names:['Wedding Style 1','Wedding Style 2','Wedding Style 3','Wedding Style 4','Wedding Style 5'], start:10},
+  casual: {label:'Casual & Everyday Outfits', names:['Casual Style 1','Casual Style 2','Casual Style 3','Casual Style 4','Casual Style 5'], start:15}
 };
 function showImageFallback(img){
   if(!img || img.dataset.fallbackShown) return;
@@ -81,10 +82,10 @@ function openOccasion(key){
   document.getElementById('occasionCategories').style.display='none';
   document.getElementById('occasionGalleryView').style.display='block';
   document.getElementById('occasionGalleryTitle').textContent=group.label;
-  document.getElementById('occasionCount').textContent='20 outfit ideas in '+group.label;
+  document.getElementById('occasionCount').textContent='5 style inspirations in '+group.label+' — images are inspiration only';
   const gallery=document.getElementById('occasionGallery');
   gallery.innerHTML=group.names.map((name,index)=>{
-    const imageUrl=occasionPhotos[index];
+    const imageUrl=occasionPhotos[group.start + index];
     return `<article class="occasion-card"><img loading="lazy" src="${imageUrl}" alt="${name}" onerror="showImageFallback(this)"><div class="occasion-card-info"><h3>${name}</h3><button type="button" onclick="selectOccasionOutfit('${key}',${index})">Select this outfit</button></div></article>`;
   }).join('');
   document.getElementById('browseOccasions').scrollIntoView({behavior:'smooth'});
@@ -98,7 +99,7 @@ function selectOccasionOutfit(key,index){
   const group=occasionOutfits[key]; const outfit=group.names[index];
   const select=document.getElementById('customerStyle'); select.value='Custom Design';
   const notes=document.getElementById('customerNotes');
-  const chosen='Selected outfit: '+outfit+' ('+group.label+')';
+  const chosen='Selected style inspiration: '+outfit+' ('+group.label+'). Please confirm the final design and front/back construction with the tailor.';
   const existing=notes.value.split('\n').filter(line=>!line.startsWith('Selected outfit:'));
   notes.value=[chosen,...existing].filter(Boolean).join('\n');
   document.getElementById('order').scrollIntoView({behavior:'smooth'}); notes.focus({preventScroll:true});
